@@ -6,5 +6,5 @@ def test_index():
 
     assert response.status_code == 200
     assert response.json == {
-        "message": "Test huts egiteko"
+        "message": "DevSecOps demo aplikazioa"
     }
